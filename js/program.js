@@ -1,4 +1,4 @@
-fetch("../data/program.json")
+fetch("./data/program.json")
   .then(response => response.json())
   .then(({ program, people }) => {
     document.title = program.title;
