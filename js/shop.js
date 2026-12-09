@@ -1,4 +1,4 @@
-fetch("../data/shop.json")
+fetch("./data/shop.json")
   .then(response => response.json())
   .then(data => {
     document.querySelector("#node_for_insert").innerHTML = data
