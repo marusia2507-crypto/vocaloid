@@ -5,7 +5,7 @@
     "vendor_code": "TS-MIKU-01",
     "description": "Хлопковая футболка с принтом",
     "price": 1500,
-    "img": "./img/TMiku1.jpg"
+    "img": "./img/tmiku1.jpg"
   },
   {
     "id": "2",
@@ -13,7 +13,7 @@
     "vendor_code": "FG-RIN-01",
     "description": "Коллекционная фигурка 15 см",
     "price": 3200,
-    "img": "./img/RinFig.jpg"
+    "img": "./img/rinfig.jpg"
   },
   {
     "id": "3",
@@ -21,7 +21,7 @@
     "vendor_code": "PN-LEN-01",
     "description": "Металлический значок 3 см",
     "price": 300,
-    "img": "./img/LinPin.jpg"
+    "img": "./img/linpin.jpg"
   },
   {
     "id": "4",
@@ -29,7 +29,7 @@
     "vendor_code": "TS-LUKA-01",
     "description": "Футболка oversize с принтом",
     "price": 1700,
-    "img": "./img/LukaT.jpg"
+    "img": "./img/lukat.jpg"
   },
   {
     "id": "5",
@@ -37,7 +37,7 @@
     "vendor_code": "FG-TETO-01",
     "description": "Фигурка с подставкой 12 см",
     "price": 2900,
-    "img": "./img/TetoFig.jpg"
+    "img": "./img/tetofig.jpg"
   },
   {
     "id": "6",
@@ -45,7 +45,7 @@
     "vendor_code": "PN-GUMI-01",
     "description": "Набор значков",
     "price": 560,
-    "img": "./img/GumiPin.jpg"
+    "img": "./img/gumipin.jpg"
   },
   {
     "id": "7",
@@ -53,7 +53,7 @@
     "vendor_code": "PS-MIKU-01",
     "description": "Постер A3",
     "price": 600,
-    "img": "./img/MikuPoster.jpg"
+    "img": "./img/mikuposter.jpg"
   },
   {
     "id": "8",
@@ -61,7 +61,7 @@
     "vendor_code": "TS-Meiko-01",
     "description": "Футболка с принтом",
     "price": 1600,
-    "img": "./img/MeikoT.jpg"
+    "img": "./img/meikot.jpg"
   },
   {
     "id": "9",
@@ -69,7 +69,7 @@
     "vendor_code": "FG-MIKU-01",
     "description": "Фигурка в динамической позе",
     "price": 3500,
-    "img": "./img/MikuFig.jpg"
+    "img": "./img/mikufig.jpg"
   },
   {
     "id": "10",
