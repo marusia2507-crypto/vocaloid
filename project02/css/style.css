@@ -1,0 +1,39 @@
+.card-subtitle {
+  margin-top: 1.5rem;
+}
+
+.people {
+  align-self: center;
+  height: 300px;
+  width: fit-content;
+}
+
+/* Карточка персонажа */
+.character-card {
+  width: 210px;
+}
+
+.character-card img {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  align-self: center;
+}
+
+/* Ссылки внутри страницы */
+.card-link {
+  margin-right: 1rem;
+}
+
+/* Адаптив */
+@media (max-width: 576px) {
+  .character-card {
+    width: 100%;
+  }
+  .character-card img {
+    width: 100%;
+    height: auto;
+  }
+}
+
+
